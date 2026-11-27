@@ -83,7 +83,7 @@ const DeviceCard = ({
           <h3 className="text-ink min-w-0 text-[22px] leading-[1.2] font-bold break-words sm:text-[length:var(--text-h3)]">
             {name}
           </h3>
-          <span className="bg-surface-active text-ink-muted mt-[3px] max-w-[40%] shrink-0 truncate rounded-[3.905px] px-[9px] py-[5px] text-[13px] leading-[1.2] font-normal">
+          <span className="bg-surface-active text-ink mt-[3px] max-w-[40%] shrink-0 truncate rounded-[3.905px] px-[9px] py-[5px] text-[13px] leading-[1.2] font-normal">
             {codename}
           </span>
         </div>
@@ -91,7 +91,7 @@ const DeviceCard = ({
         <div className="mt-[10px] flex items-center gap-[10px]">
           {/* Shows maintainer initials when no GitHub is mapped, on 404, or when
               Data Saver / 2G is active to save round-trips. */}
-          <span className="bg-surface-active text-ink-muted relative flex size-[28px] shrink-0 items-center justify-center overflow-clip rounded-full text-[12px] font-semibold select-none">
+          <span className="bg-surface-active text-ink relative flex size-[28px] shrink-0 items-center justify-center overflow-clip rounded-full text-[12px] font-semibold select-none">
             <span aria-hidden="true">{maintainer.charAt(0).toUpperCase()}</span>
             {maintainerGitHub &&
             !(

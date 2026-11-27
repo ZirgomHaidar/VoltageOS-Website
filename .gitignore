@@ -34,3 +34,11 @@ dist-ssr
 *.key
 *.p12
 .vercel
+
+# Agent contract (local only) — see AGENTS.md §7
+# cykeek:begin
+AGENTS.md
+DESIGN.md
+HEARTBEAT.md
+.cykeek/
+# cykeek:end

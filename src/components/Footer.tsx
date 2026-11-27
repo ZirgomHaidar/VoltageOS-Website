@@ -42,7 +42,7 @@ const columns = [
 ]
 
 const linkClass =
-  "text-ink-muted hover:text-ink focus-visible:text-ink text-[length:var(--text-body-md)] leading-[1.2] font-normal tracking-[var(--tracking-body)] transition-colors"
+  "text-ink-muted hover:text-ink focus-visible:text-ink inline-flex min-h-11 items-center text-[length:var(--text-body-md)] leading-[1.2] font-normal tracking-[var(--tracking-body)] transition-colors"
 
 /** Routes stay in-app via `Link`; absolute URLs open in a new tab. */
 const FooterLink = ({ href, children }: { href: string; children: string }) =>
@@ -95,7 +95,7 @@ const Footer = () => {
                 {column.title}
               </h2>
 
-              <ul className="mt-[24px] flex flex-col gap-[22px]">
+              <ul className="mt-[24px] flex flex-col">
                 {column.links.map((link) => (
                   <li key={link.name}>
                     <FooterLink href={link.href}>{link.name}</FooterLink>

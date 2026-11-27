@@ -68,7 +68,7 @@ const FilterRow = ({
           onClick={() => onChange(option)}
           aria-pressed={active}
           className={cn(
-            "ease-surface h-[38px] shrink-0 rounded-full px-[18px] text-[length:var(--text-body-sm)] leading-[1.2] font-medium whitespace-nowrap transition-colors duration-300",
+            "ease-surface h-11 shrink-0 rounded-full px-[18px] text-[length:var(--text-body-sm)] leading-[1.2] font-medium whitespace-nowrap transition-colors duration-300",
             active
               ? "bg-surface-active text-ink"
               : "text-ink-nav hover:text-ink",
@@ -210,7 +210,7 @@ const Devices = () => {
                   autoCapitalize="off"
                   spellCheck={false}
                   enterKeyHint="search"
-                  className="text-ink placeholder:text-ink-nav min-w-0 flex-1 bg-transparent text-[length:var(--text-body-sm)] leading-[1.2] font-medium outline-none [&::-webkit-search-cancel-button]:hidden"
+                  className="text-ink placeholder:text-ink-nav min-w-0 flex-1 self-stretch bg-transparent text-[length:var(--text-body-sm)] leading-[1.2] font-medium outline-none [&::-webkit-search-cancel-button]:hidden"
                 />
               </label>
 
@@ -221,7 +221,7 @@ const Devices = () => {
                   type="button"
                   onClick={() => setQuery("")}
                   aria-label="Clear search"
-                  className="text-ink-nav hover:text-ink ease-surface shrink-0 transition-colors duration-300"
+                  className="text-ink-nav hover:text-ink ease-surface -mr-3 flex size-11 shrink-0 items-center justify-center transition-colors duration-300"
                 >
                   <svg
                     viewBox="0 0 20 20"
